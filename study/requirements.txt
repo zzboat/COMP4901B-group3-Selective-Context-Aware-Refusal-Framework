@@ -1,0 +1,8 @@
+# Install in a CUDA PyTorch environment. Full host build in the results manifest.
+transformers==4.56.2
+accelerate==1.10.1
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.5.3
+requests==2.32.3
+numpy==1.26.4

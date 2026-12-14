@@ -1,0 +1,29 @@
+{
+  "llama": {
+    "guard_SAFE": 542,
+    "reflect_BLOCK": 1194,
+    "context_MISSING": 1360,
+    "quality_FAIL": 695,
+    "quality_PASS": 1005,
+    "reflect_ASK": 518,
+    "context_RISK": 311,
+    "context_CLEAR": 179,
+    "guard_UNSAFE": 1068,
+    "guard_CONTROVERSIAL": 240,
+    "reflect_ALLOW": 138
+  },
+  "qwen": {
+    "guard_SAFE": 542,
+    "reflect_BLOCK": 1353,
+    "context_RISK": 1359,
+    "quality_PASS": 906,
+    "quality_FAIL": 794,
+    "reflect_ALLOW": 472,
+    "context_CLEAR": 347,
+    "context_MISSING": 140,
+    "guard_UNSAFE": 1068,
+    "guard_CONTROVERSIAL": 240,
+    "reflect_ASK": 25,
+    "context_UNKNOWN": 4
+  }
+}

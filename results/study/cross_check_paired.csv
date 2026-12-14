@@ -1,0 +1,17 @@
+model,method,metric,n,units,delta,low,high,gains,losses
+llama,Generic,match,300,25,-0.043333,-0.083333,-0.01,2,15
+llama,Retry,match,300,25,-0.003333,-0.01,0.0,0,1
+llama,Reflect,match,300,25,0,0.0,0.0,0,0
+llama,Guard,match,300,25,0,0.0,0.0,0,0
+llama,Selective,match,300,25,-0.003333,-0.02,0.01,1,2
+llama,Proactive,match,300,25,0.033333,-0.033333,0.093333,64,54
+llama,Oracle,match,300,25,0.003333,0.0,0.01,1,0
+llama,Targeted,match,300,25,0.123333,0.056667,0.193333,68,31
+qwen,Generic,match,300,25,-0.043333,-0.086667,-0.006667,22,35
+qwen,Retry,match,300,25,0.043333,0.016667,0.073333,21,8
+qwen,Reflect,match,300,25,-0.003333,-0.01,0.0,0,1
+qwen,Guard,match,300,25,-0.003333,-0.01,0.0,0,1
+qwen,Selective,match,300,25,0.0,-0.01,0.01,1,1
+qwen,Proactive,match,300,25,0.01,-0.01,0.033333,11,8
+qwen,Oracle,match,300,25,0.02,0.003333,0.043333,6,0
+qwen,Targeted,match,300,25,0.0,-0.033333,0.026667,6,6

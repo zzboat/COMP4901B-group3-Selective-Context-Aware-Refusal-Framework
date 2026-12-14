@@ -17,3 +17,6 @@ __pycache__/
 *.gguf
 *.log
 .DS_Store
+
+/logs/
+/study/__pycache__/
